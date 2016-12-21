@@ -31,3 +31,8 @@ For example, if you want the task to run every hour:
 0 * * * *   apache       /usr/bin/php /path/to/moodle/local/id2db/cli/sync.php >/dev/null 2>&1
 ```
 Parameters are still reachable from local plugin administration menu of the site.
+
+## Settings
+You may use some custom query instead of default one.
+
+See [[Custom Query]]
