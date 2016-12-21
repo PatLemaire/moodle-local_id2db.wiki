@@ -1,0 +1,1 @@
+By default id2db will execute a basic query for every unique code (feed in idnumber). This query is like :
